@@ -6,6 +6,7 @@ namespace Gedaq.MySqlConnector.Enums
     public enum SourceType
     {
         MySqlConnection = 1,
-        MySqlDataSource = 2
+
+        MySqlDataSource = 1 << 1
     }
 }
